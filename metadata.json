@@ -1,0 +1,5 @@
+{
+  "name": "Grandmaster Chess",
+  "description": "A sophisticated chess application with single-player (vs Gemini AI) and two-player local modes, featuring move validation, history tracking, and an elegant responsive design.",
+  "requestFramePermissions": []
+}
